@@ -105,27 +105,26 @@ Phần mềm hỗ trợ quy trình in ấn, bình trang PDF, sắp xếp ảnh v
 
 ---
 
-### 3. HuflitShopCore — E-commerce & Logistics Platform
+### 3. HuflitShop — E-commerce Web Application
 
 **Academic Project | Dự án học tập**
 
-An e-commerce platform focused on fashion retail, inventory management and logistics integration.
+HuflitShop is an e-commerce web application developed as an academic project, focusing on online shopping, product management and order processing.
 
-Hệ thống thương mại điện tử thời trang với các chức năng quản lý sản phẩm, tồn kho, khuyến mãi và mô phỏng giao hàng.
+HuflitShop là website thương mại điện tử được xây dựng trong khuôn khổ dự án học tập, tập trung vào trải nghiệm mua sắm trực tuyến, quản lý sản phẩm và xử lý đơn hàng.
 
 **Key Features | Chức năng chính**
-- Product and order management.
-- Inventory management using FIFO.
-- Personalized product recommendations.
-- Promotion management.
-- Delivery service integration simulation.
+- Product browsing and management.
+- Shopping cart and order processing.
+- Inventory management.
+- Promotion and discount management.
+- Customer and order management.
 
 **Technology Stack**
 
-`C#` · `ASP.NET Core MVC 8` · `Entity Framework Core` · `SQL Server` · `Bootstrap` · `JavaScript`
+`C#` · `ASP.NET Core MVC` · `Entity Framework Core` · `SQL Server` · `Bootstrap` · `JavaScript`
 
-🔗 [Source Code](https://github.com/DucHo1706/HuflitShop)
-
+🌐 [Live Demo](http://huflitshop.runasp.net/)
 ---
 
 ### 4. CSDLPTDOANTH — Distributed Database Project
