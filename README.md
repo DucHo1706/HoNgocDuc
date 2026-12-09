@@ -9,7 +9,7 @@
     <a href="https://recruitinsightai.com">
       <img src="https://img.shields.io/badge/Live_Demo-RecruitInsightAI-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
     </a>
-    <a href="mailto:your-email@gmail.com">
+    <a href="mailto:duc.18052005@gmail.com">
       <img src="https://img.shields.io/badge/Email-Liên_hệ-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
     </a>
   </p>
